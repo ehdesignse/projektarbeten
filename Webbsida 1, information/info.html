@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Så gör vi våra blomörhängen | EH Design</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@700&display=swap" rel="stylesheet">
+
+    <link href="css/bootstrap.css" rel="stylesheet">
+
+    <style>
+              footer a {
+  color: #b48498 !important; 
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #9b6f84 !important; 
+  text-decoration: underline;
+}
+    </style>
+  </head>
+  <body>
+
+    <nav class="sidebar">
+      <img src="img/logo2.png" alt="EH Design logotyp">
+      <h2 style="font-family: 'Garamond', cursive;">EH Design</h2>
+      <a href="info.html" class="fw-bold">Så gör vi</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+
+
+<header class="position-relative text-center text-white mb-5">
+  <div class="video-wrapper position-relative">
+    <video id="heroVideo" autoplay muted loop playsinline class="w-100" style="max-height: 70vh; object-fit: cover;">
+      <source src="img/video1.mp4" type="video/mp4">
+      Din webbläsare stödjer inte videouppspelning.
+    </video>
+
+    <div class="overlay position-absolute top-0 start-0 w-100 h-100"></div>
+  </div>
+
+  <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+    <div class="bg-dark bg-opacity-50 p-4 rounded">
+      <h1 class="display-4 fw-bold" style="font-family: 'Tangerine', cursive;">Från blomma till smycke</h1>
+      <p class="lead">Så förvandlar vi riktiga blommor till unika örhängen</p>
+    </div>
+  </div>
+</header>
+
+
+    <section class="container my-5">
+      <h2 class="text-center mb-4" style="color: #b9839f;">Så går det till</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4 text-center">
+          <img src="img/3.jpg" alt="Plocka blommor" class="img-fluid rounded shadow-sm mb-2">
+          <h5>Steg 1</h5>
+          <p>Vi plockar blommor som har perfekt färg och form för smycken. Både hela blommor och även enstaka blad.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <img src="img/4.jpg" alt="Torkning av blommor" class="img-fluid rounded shadow-sm mb-2">
+          <h5>Steg 2</h5>
+          <p>Blommorna torkas varsamt så att färgen bevaras. Vi använder oss av både mikrovågsugn och pressar i växtpress eller böcker.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <img src="img/5.png" alt="Hälla resin" class="img-fluid rounded shadow-sm mb-2">
+          <h5>Steg 3</h5>
+          <p>Vi penslar UV-resin över blommorna för att kapsla in dem och få en klar, glansig yta.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-body-secondary py-5">
+      <div class="container">
+        <p class="float-end mb-1">
+          <a href="#">Till toppen</a></p>
+        <p class="mb-1">
+          © EH design - Företaget som blommar
+        </p>
+        <p class="mb-0">
+          
+          <a href="https://eh-design.se/contact">Kontakta oss</a>.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+  // 🎬 Sätter videons uppspelningshastighet (slow motion)
+  document.addEventListener("DOMContentLoaded", function() {
+    const video = document.getElementById("heroVideo");
+    if (video) {
+      video.playbackRate = 0.5; // 0.5 = halva hastigheten
+    }
+  });
+</script>
+  </body>
+</html>

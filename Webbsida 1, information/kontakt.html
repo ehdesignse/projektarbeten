@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt | EH Design</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@700&display=swap" rel="stylesheet">
+
+    <link href="css/bootstrap.css" rel="stylesheet">
+
+    <style>
+              footer a {
+  color: #b48498 !important; 
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #9b6f84 !important; 
+  text-decoration: underline;
+}
+
+.btn-primary {
+    background-color: #caa1b2;
+    border-color: #caa1b2;
+  }
+
+  .btn-primary:hover {
+    background-color: #b6899c;
+    border-color: #b6899c;
+  }
+
+  .form-check-input:checked {
+    background-color: #caa1b2;
+    border-color: #caa1b2;
+  }
+
+  form {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+    </style>
+  </head>
+  <body>
+
+    <nav class="sidebar">
+      <img src="img/logo2.png" alt="EH Design logotyp">
+      <h2 style="font-family: 'Garamond', cursive;">EH Design</h2>
+      <a href="info.html">Så gör vi</a>
+      <a href="kontakt.html" class="fw-bold">Kontakt</a>
+    </nav>
+
+
+<header class="position-relative text-center text-white mb-5">
+  <div class="video-wrapper position-relative">
+    <video id="heroVideo" autoplay muted loop playsinline class="w-100" style="max-height: 30vh; object-fit: cover;">
+      <source src="img/video1.mp4" type="video/mp4">
+      Din webbläsare stödjer inte videouppspelning.
+    </video>
+
+    <div class="overlay position-absolute top-0 start-0 w-100 h-100"></div>
+  </div>
+
+  <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+    <div class="bg-dark bg-opacity-50 p-4 rounded">
+      <h1 class="display-4 fw-bold" style="font-family: 'Tangerine', cursive;">Från blomma till smycke</h1>
+      <p class="lead">Kontakta oss för att boka kurs</p>
+    </div>
+  </div>
+</header>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4" style="font-family: 'Tangerine', cursive; font-size: 2.5rem;">
+    Kontakta oss
+  </h2>
+
+  <form class="p-4 rounded shadow-sm bg-light">
+    <div class="mb-3">
+      <label for="name" class="form-label">Namn</label>
+      <input type="text" class="form-control" id="name" placeholder="Ditt namn" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">E-postadress</label>
+      <input type="email" class="form-control" id="email" placeholder="namn@exempel.se" required>
+    </div>
+
+    <div class="mb-4">
+      <label class="form-label d-block mb-2">Kurs jag vill boka</label>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="kurs" id="pressaBlommor" required>
+        <label class="form-check-label" for="pressaBlommor">
+          Pressa blommor - grundkurs
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="kurs" id="resinGrundkurs" required>
+        <label class="form-check-label" for="resinGrundkurs">
+          Arbeta med resin - grundkurs
+        </label>
+      </div>
+    </div>
+
+    <div class="mb-4">
+      <label for="ovrigt" class="form-label">Övrigt</label>
+      <textarea class="form-control" id="ovrigt" rows="4" placeholder="Dina frågor eller kommentarer..."></textarea>
+    </div>
+
+    <div class="form-check mb-4">
+      <input class="form-check-input" type="checkbox" value="" id="gdprCheck" required>
+      <label class="form-check-label" for="gdprCheck">
+        Jag godkänner att mina uppgifter hanteras enligt GDPR.
+      </label>
+    </div>
+
+    <div class="text-end">
+      <button type="submit" class="btn btn-primary px-4 py-2">
+        Skicka
+      </button>
+    </div>
+  </form>
+</section>
+
+
+    <footer class="text-body-secondary py-5">
+      <div class="container">
+        <p class="float-end mb-1">
+          <a href="#">Till toppen</a></p>
+        <p class="mb-1">
+          © EH design - Företaget som blommar
+        </p>
+        <p class="mb-0">
+          
+          <a href="https://eh-design.se/contact">Kontakta oss</a>.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+  // 🎬 Sätter videons uppspelningshastighet (slow motion)
+  document.addEventListener("DOMContentLoaded", function() {
+    const video = document.getElementById("heroVideo");
+    if (video) {
+      video.playbackRate = 0.5; // 0.5 = halva hastigheten
+    }
+  });
+</script>
+  </body>
+</html>
